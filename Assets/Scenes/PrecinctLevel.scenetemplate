@@ -29,6 +29,8 @@ MonoBehaviour:
     instantiationMode: 0
   - dependency: {fileID: 7400000, guid: 9a0c27d16f65844409070bea9e7e3222, type: 2}
     instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: e532d7dfcff49994984eeca5c53316bc, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 3276989182722998036, guid: 2eafb1263ec780548af3aeee209749fc, type: 3}
     instantiationMode: 0
   - dependency: {fileID: 8300000, guid: b1dafc36e2e2db74d997d41d72a78686, type: 3}
@@ -143,14 +145,18 @@ MonoBehaviour:
     instantiationMode: 0
   - dependency: {fileID: 9100000, guid: ad354730b29ce6d4a836392741d263f0, type: 2}
     instantiationMode: 0
-  - dependency: {fileID: 8300000, guid: 2fdf3badbaf437a4dae3353953a6d28b, type: 3}
-    instantiationMode: 1
+  - dependency: {fileID: 2800000, guid: 8ab7fa9f493bc634cb6c680b9cee9d68, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 9100000, guid: ca9f2329e07701a49890bcbe90a9cbe6, type: 2}
     instantiationMode: 0
   - dependency: {fileID: 11400000, guid: 92afdbdd41141c14c80909b5eb68e59d, type: 2}
     instantiationMode: 1
+  - dependency: {fileID: 7082944146818406342, guid: 9e705370b729d444eb8f3eef22feeab7, type: 3}
+    instantiationMode: 0
   - dependency: {fileID: 2800000, guid: c8d0522a32b08504c9be7f529b73fa93, type: 3}
     instantiationMode: 0
+  - dependency: {fileID: 8300000, guid: 2fdf3badbaf437a4dae3353953a6d28b, type: 3}
+    instantiationMode: 1
   - dependency: {fileID: 8195815543321755544, guid: 4a39be2e8c3868c4cb6b268b3869116a, type: 3}
     instantiationMode: 0
   - dependency: {fileID: 8300000, guid: 0e46c629d2c60ea49a03790bad25fe2b, type: 3}
@@ -168,6 +174,8 @@ MonoBehaviour:
   - dependency: {fileID: 7360131742686221357, guid: 6b8daffc7daf2024ca1ce58ca3b9d965, type: 3}
     instantiationMode: 0
   - dependency: {fileID: 2100000, guid: 81afc7aa622407147a62ba95250c868e, type: 2}
+    instantiationMode: 0
+  - dependency: {fileID: 238284598493433207, guid: a952e14e5e170e6489dd3d966a34ff75, type: 3}
     instantiationMode: 0
   - dependency: {fileID: 2800000, guid: d9354add2e34388459a6d0ca2244799b, type: 3}
     instantiationMode: 0

@@ -17,6 +17,7 @@ public class CollectEvidence : MonoBehaviour, IInteractable
 
     public void Interact()
     {
+
         Destroy(this.gameObject);
         evidence += 1;
         if (evidence == 5)
