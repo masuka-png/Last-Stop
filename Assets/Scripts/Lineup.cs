@@ -8,23 +8,45 @@ public class Lineup : MonoBehaviour
     public GameObject ExistingUI;
     public GameObject LineupUI;
     public GameObject Sprites;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public GameObject StartLineupUI;
+
+    private bool playerInRange;
+
     void Start()
     {
         LineupUI.SetActive(false);
+        StartLineupUI.SetActive(false);
     }
 
-    // Update is called once per frame
     void OnTriggerEnter(Collider other)
     {
+        if (!other.transform.IsChildOf(Player.transform)) return;
+
+        playerInRange = true;
+        StartLineupUI.SetActive(true);
+    }
+
+    void OnTriggerExit(Collider other)
+    {
+        if (!other.transform.IsChildOf(Player.transform)) return;
+
+        playerInRange = false;
+        StartLineupUI.SetActive(false);
+    }
+
+    void Update()
+    {
+        if (!playerInRange || !Input.GetKeyDown(KeyCode.E)) return;
+
+        playerInRange = false;
+        StartLineupUI.SetActive(false);
         Player.SetActive(false);
-        Camera.SetActive(true); 
+        Camera.SetActive(true);
         ExistingUI.SetActive(false);
         LineupUI.SetActive(true);
         Sprites.SetActive(true);
-        Cursor.visible = true;
         Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
-
 
 }

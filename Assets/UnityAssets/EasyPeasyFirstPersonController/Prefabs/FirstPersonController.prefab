@@ -104,6 +104,7 @@ GameObject:
   - component: {fileID: 9156347144040445545}
   - component: {fileID: 9156347144040445544}
   - component: {fileID: 825849739443659256}
+  - component: {fileID: 8376491291909573766}
   m_Layer: 2
   m_Name: FirstPersonController
   m_TagString: Untagged
@@ -175,6 +176,14 @@ MonoBehaviour:
   slideSpeed: 6
   mouseSensitivity: 2
   strafeTiltAmount: 1.5
+  groundAcceleration: 50
+  groundDeceleration: 60
+  currentVelocity: {x: 0, y: 0, z: 0}
+  enableSmoothCrouch: 0
+  crouchTransitionSpeed: 0
+  enableSlopeSliding: 0
+  slideUphillFriction: 0
+  slideSteerControl: 0
   playerCamera: {fileID: 9156347143994207885}
   cameraParent: {fileID: 9156347144824098802}
   groundCheck: {fileID: 9156347144365898843}
@@ -196,6 +205,8 @@ MonoBehaviour:
   currentBobIntensity: 0
   currentBobSpeed: 0
   targetTilt: 0
+  cameraShakeTimer: 0
+  cameraShakeIntensity: 0
   standingCameraHeight: 1.75
   crouchingCameraHeight: 1
   crouchingCharacterControllerHeight: 1
@@ -205,10 +216,10 @@ MonoBehaviour:
   ledgeLayer:
     serializedVersion: 2
     m_Bits: 1
-  ledgeDetectionDistance: 1
-  climbDuration: 1
-  climbHeightArc: 0.4
-  climbTiltAmount: -7
+  ledgeDetectionDistance: 0
+  climbDuration: 0
+  climbHeightArc: 0
+  climbTiltAmount: 0
   swimSpeed: 4
   swimSprintSpeed: 6
   waterDrag: 2
@@ -221,7 +232,8 @@ MonoBehaviour:
   useHeadBob: 1
   useCameraTilt: 1
   useClimbTilt: 1
-  currentStateDebug: 1
+  currentStateDebug: 0
+  cameraShakeDirection: {x: 0, y: 0, z: 0}
 --- !u!114 &825849739443659256
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -234,6 +246,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 245deb3b698c6de4d80fdc6bcd905053, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &8376491291909573766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9156347144040445547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f5de24f5da68c446878da407ef13b21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interactor
+  InteractorSource: {fileID: 9156347143994207885}
+  InteractRange: 5
 --- !u!1 &9156347144365898844
 GameObject:
   m_ObjectHideFlags: 0
@@ -326,6 +352,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -347,9 +375,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &9156347144824098803
 GameObject:
