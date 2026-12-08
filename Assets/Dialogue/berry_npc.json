@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-﻿{"inkVersion":20,"root":[["^Um Detective I dont know why they brought me here. ",{"#":"portrait:berry"},{"#":"audio:berry"},"\n","^I was friends with that guy before he fired me why would I kill him.","\n","^Sorry for not talking that loudly Im just a bit scared at the moment.","\n","^I dont know what more I can tell you.","\n",["done",{"#f":5,"#n":"g-0"}],null],"done",{"#f":1}],"listDefs":{}}
-=======
-﻿{"inkVersion":20,"root":[["^Oh, Hi!",{"#":"portrait:berry"},{"#":"audio:berry"},"\n","^Yeah..?","\n","^...me?","\n","^I totally didn't do it, nah.","\n","^Who on earth would even do something like that??","\n",["done",{"#f":5,"#n":"g-0"}],null],"done",{"#f":1}],"listDefs":{}}
->>>>>>> Stashed changes
+﻿{"inkVersion":20,"root":[["^Um Detective I dont know why they brought me here. ",{"#":"portrait:berry"},{"#":"audio:berry"},"\n","^I was friends with that guy before he fired me why would I kill him.","\n","^Sorry for not talking that loudly Im just a bit scared at the moment.","\n","^I dont know what more I can tell you.","\n",{"#":"layout:left"},{"#":"portrait:protag"},{"#":"audio:protag"},"^YOOOOOOOOO","\n","^MY GUYY","\n",["done",{"#f":5,"#n":"g-0"}],null],"done",{"#f":1}],"listDefs":{}}
