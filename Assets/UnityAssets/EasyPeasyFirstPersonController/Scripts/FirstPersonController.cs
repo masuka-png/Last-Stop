@@ -109,6 +109,12 @@ namespace EasyPeasyFirstPersonController
                 GUILayout.Label("Current State: " + currentState.GetType().Name);
         }
 
+        private void OnEnable()
+        {
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
+
         private void Awake()
         {
             cam = playerCamera.GetComponent<Camera>();
