@@ -14,13 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: ash
   dialogueTypingSoundClips:
-  - {fileID: 8300000, guid: cd25e21663d774c439663ab90769a1c5, type: 3}
-  - {fileID: 8300000, guid: 20afbfc08dc5bf148996df3f0f8c493e, type: 3}
-  - {fileID: 8300000, guid: 233ac3f6cebcf3b43b08eefc753bbeee, type: 3}
-  - {fileID: 8300000, guid: b1dafc36e2e2db74d997d41d72a78686, type: 3}
-  - {fileID: 8300000, guid: 9053b3f82e1c24541b017c11ab0817d5, type: 3}
-  - {fileID: 8300000, guid: 0e46c629d2c60ea49a03790bad25fe2b, type: 3}
+  - {fileID: 8300000, guid: d22faeb74a3e27147987c053d780883a, type: 3}
+  - {fileID: 8300000, guid: ca9075dea5600294888e5c3346ee6b61, type: 3}
+  - {fileID: 8300000, guid: 4c1d6b5b90dc45948abac9cb1dd3cece, type: 3}
+  - {fileID: 8300000, guid: 0b4308b85d659a641b6eb0af662e39e2, type: 3}
+  - {fileID: 8300000, guid: 3bbc965df10afe94e874fe0d128099e6, type: 3}
+  - {fileID: 8300000, guid: f213f2209ddba704cbbb0ffb1ccffbbf, type: 3}
   frequencyLevel: 2
   minPitch: 0.41
   maxPitch: 0.8
-  stopAudioSource: 0
+  stopAudioSource: 1

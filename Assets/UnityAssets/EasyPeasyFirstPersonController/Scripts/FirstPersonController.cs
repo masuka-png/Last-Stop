@@ -139,7 +139,7 @@ namespace EasyPeasyFirstPersonController
         {
             // Freeze the player while dialogue is playing
             DialogueManager dm = DialogueManager.GetInstance();
-            bool inDialogue = dm != null && dm.dialogueIsPlaying;
+            bool inDialogue = dm != null && dm.DialogueIsPlaying;
 
             // Only touch the cursor when the dialogue state changes
             if (inDialogue != wasInDialogue)
