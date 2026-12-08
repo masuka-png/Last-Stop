@@ -14,13 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: ned
   dialogueTypingSoundClips:
-  - {fileID: 8300000, guid: 993f2a29a837b6e4fb0cd942ff46f106, type: 3}
-  - {fileID: 8300000, guid: 7a3c74ae0f380da4b85f97288f45fea8, type: 3}
-  - {fileID: 8300000, guid: 44af672815f137147b69f447bb59453d, type: 3}
-  - {fileID: 8300000, guid: 535f0fd068e963343b0ad630ed8bef48, type: 3}
-  - {fileID: 8300000, guid: fea208a86a23cf447919401552e9b49d, type: 3}
-  - {fileID: 8300000, guid: 2dd364831eee27f4f8ed5b88688f1d80, type: 3}
+  - {fileID: 8300000, guid: 4de177bf25f013247bfd30842ff14c83, type: 3}
+  - {fileID: 8300000, guid: 59934282bdb23bd449a3be3952dca325, type: 3}
+  - {fileID: 8300000, guid: be0b9e0d3f1fd5e499bd5cb31fc52c14, type: 3}
+  - {fileID: 8300000, guid: 0d39237fde4ae93498e9757e7fc752fa, type: 3}
+  - {fileID: 8300000, guid: ded69b8b6cfbafa45bc04c03e3579232, type: 3}
+  - {fileID: 8300000, guid: c9aaf46921a2e2e4996af4baf41eec67, type: 3}
   frequencyLevel: 3
-  minPitch: 0.86
+  minPitch: 0.92
   maxPitch: 1.22
   stopAudioSource: 0

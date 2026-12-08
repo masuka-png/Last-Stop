@@ -14,13 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: chief
   dialogueTypingSoundClips:
-  - {fileID: 8300000, guid: 4f7866f6cd3afad45ab095602e4fcb84, type: 3}
-  - {fileID: 8300000, guid: 7bbb3294257b7304fbc2fc4507431f20, type: 3}
-  - {fileID: 8300000, guid: 7f79f8fcc26680b458efca9048e382d6, type: 3}
-  - {fileID: 8300000, guid: b119e8e34920b6849b3554ba565614a7, type: 3}
-  - {fileID: 8300000, guid: a943cd4579776994db01c8f299ff1543, type: 3}
-  - {fileID: 8300000, guid: 93c1867ab41065c44816c041a0b4df57, type: 3}
-  frequencyLevel: 2
-  minPitch: 0.52
-  maxPitch: 0.63
-  stopAudioSource: 0
+  - {fileID: 8300000, guid: da02f55f56ee0a849bc875cacedf5ba3, type: 3}
+  - {fileID: 8300000, guid: 657285447b0d6b84ba1ab23ba65c0717, type: 3}
+  - {fileID: 8300000, guid: c9c187351931fc843872dcb56968b534, type: 3}
+  - {fileID: 8300000, guid: ea37ff3d01a42be4dbf8d7275fe70b1c, type: 3}
+  - {fileID: 8300000, guid: 614e9d6d9bfb4f2419382c94efb2b14d, type: 3}
+  - {fileID: 8300000, guid: 415b7db092faa044c98d992ac6633db1, type: 3}
+  frequencyLevel: 4
+  minPitch: 0.44
+  maxPitch: 0.49
+  stopAudioSource: 1
