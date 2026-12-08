@@ -10,10 +10,11 @@ public class Interactor : MonoBehaviour
 
     public Transform InteractorSource;
     public float InteractRange;
+    public GameObject InteractUI;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        InteractUI.SetActive(false);
     }
 
     // Update is called once per frame
@@ -26,6 +27,7 @@ public class Interactor : MonoBehaviour
             {
                 IInteractable interactObj = hitInfo.collider.GetComponentInParent<IInteractable>();
                 interactObj?.Interact();
+                InteractUI.SetActive(true);
             }
         }
     }
