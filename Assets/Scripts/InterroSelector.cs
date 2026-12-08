@@ -6,12 +6,15 @@ public class InterroSelector : MonoBehaviour
 {
     [SerializeField] private Button previousButton;
     [SerializeField] private Button nextButton;
+    public AudioClip soundClip;
+    private AudioSource audioSource;
 
     private int currentSus;
 
     private void Awake()
     {
         SelectSus(0);
+        audioSource = GetComponent<AudioSource>();
     }
 
     private void SelectSus(int _index)
@@ -29,6 +32,7 @@ public class InterroSelector : MonoBehaviour
     {
         currentSus += _change;
         SelectSus(currentSus);
+        audioSource.PlayOneShot(soundClip);
     }
 
     public void confirmSus()

@@ -162,6 +162,11 @@ public class DialogueManager : MonoBehaviour
         dialoguePanel.SetActive(false);
         dialogueText.text = "";
 
+        if (ExistingUI != null)
+        {
+            ExistingUI.SetActive(true);
+        }
+
         // go back to default audio
         SetCurrentAudioInfo(defaultAudioInfo.id);
         if (sceneName == "")
