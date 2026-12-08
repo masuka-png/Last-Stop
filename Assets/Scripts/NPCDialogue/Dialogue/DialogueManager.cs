@@ -147,7 +147,11 @@ public class DialogueManager : MonoBehaviour
         displayNameText.text = "???";
         portraitAnimator.Play("default");
         layoutAnimator.Play("right");
-        ExistingUI.SetActive(false);
+        if (ExistingUI != null)
+        {
+            ExistingUI.SetActive(false);
+        }
+
 
         ContinueStory();
     }

@@ -97,22 +97,21 @@ namespace EasyPeasyFirstPersonController
         public bool useCameraTilt = true;
         public bool useClimbTilt = true;
 
-        [Header("Debug")]
-        public bool currentStateDebug = true;
+        public GameObject MenuUI;
 
         // Dialogue integration
         private bool wasInDialogue;
 
         void OnGUI()
         {
-            if (currentState != null && Application.isEditor && currentStateDebug)
-                GUILayout.Label("Current State: " + currentState.GetType().Name);
+
         }
 
         private void OnEnable()
         {
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
+            MenuUI.SetActive(false);
         }
 
         private void Awake()
@@ -137,8 +136,16 @@ namespace EasyPeasyFirstPersonController
 
         private void Update()
         {
-            // Freeze the player while dialogue is playing
-            DialogueManager dm = DialogueManager.GetInstance();
+
+            if (Input.GetKeyDown(KeyCode.Escape)) 
+            {
+                MenuUI.SetActive(true); 
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+            }
+
+                // Freeze the player while dialogue is playing
+                DialogueManager dm = DialogueManager.GetInstance();
             bool inDialogue = dm != null && dm.dialogueIsPlaying;
 
             // Only touch the cursor when the dialogue state changes
