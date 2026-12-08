@@ -68,7 +68,7 @@ namespace EasyPeasyFirstPersonController
             get
             {
 #if ENABLE_INPUT_SYSTEM
-                return Keyboard.current != null && (Keyboard.current.leftCtrlKey.isPressed || Keyboard.current.cKey.isPressed);
+                return Keyboard.current != null && (Keyboard.current.iKey.isPressed);
 #else
                 return Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.C);
 #endif
@@ -83,6 +83,18 @@ namespace EasyPeasyFirstPersonController
                 return Keyboard.current != null && (Keyboard.current.leftCtrlKey.isPressed || Keyboard.current.cKey.isPressed);
 #else
                 return Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.C);
+#endif
+            }
+        }
+
+        public bool interact
+        {
+            get
+            {
+#if ENABLE_INPUT_SYSTEM
+                return Keyboard.current != null && Keyboard.current.iKey.isPressed;
+#else
+                return Input.GetKey(KeyCode.iKey);
 #endif
             }
         }

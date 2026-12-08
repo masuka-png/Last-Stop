@@ -11,10 +11,25 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 187eef24270cf2c43a96c6da47e7fa7d, type: 3}
   m_Name: default
+<<<<<<< Updated upstream
   m_EditorClassIdentifier: Assembly-CSharp::DialogueAudioInfoSO
   id: 
   dialogueTypingSoundClips: []
   frequencyLevel: 2
   minPitch: 0.5
   maxPitch: 3
+=======
+  m_EditorClassIdentifier: 
+  id: default
+  dialogueTypingSoundClips:
+  - {fileID: 8300000, guid: cd25e21663d774c439663ab90769a1c5, type: 3}
+  - {fileID: 8300000, guid: 20afbfc08dc5bf148996df3f0f8c493e, type: 3}
+  - {fileID: 8300000, guid: 233ac3f6cebcf3b43b08eefc753bbeee, type: 3}
+  - {fileID: 8300000, guid: b1dafc36e2e2db74d997d41d72a78686, type: 3}
+  - {fileID: 8300000, guid: 9053b3f82e1c24541b017c11ab0817d5, type: 3}
+  - {fileID: 8300000, guid: 0e46c629d2c60ea49a03790bad25fe2b, type: 3}
+  frequencyLevel: 2
+  minPitch: 0.41
+  maxPitch: 0.8
+>>>>>>> Stashed changes
   stopAudioSource: 0

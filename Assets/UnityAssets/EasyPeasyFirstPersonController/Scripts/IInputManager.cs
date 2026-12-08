@@ -10,5 +10,6 @@ namespace EasyPeasyFirstPersonController
         bool sprint { get; }
         bool crouch { get; }
         bool slide { get; }
+        bool interact { get; }
     }
 }

@@ -358,6 +358,10 @@ PrefabInstance:
       propertyPath: visualCue
       value: 
       objectReference: {fileID: 1207535823}
+    - target: {fileID: 3120937607974651303, guid: 559eca3492115f74ea3874c99b600c8b, type: 3}
+      propertyPath: emoteAnimator
+      value: 
+      objectReference: {fileID: 1253639054879422522}
     - target: {fileID: 5450845578011940689, guid: 559eca3492115f74ea3874c99b600c8b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.533722
@@ -403,6 +407,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 559eca3492115f74ea3874c99b600c8b, type: 3}
+--- !u!95 &1253639054879422522 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 8014978775090965521, guid: 559eca3492115f74ea3874c99b600c8b, type: 3}
+  m_PrefabInstance: {fileID: 1253639054879422521}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2413684390695359574
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -705,6 +714,10 @@ PrefabInstance:
       propertyPath: displayNameText
       value: 
       objectReference: {fileID: 371854831231179412}
+    - target: {fileID: 2042263067340363262, guid: 01115a7fb75ddc94a85775e5367e079c, type: 3}
+      propertyPath: defaultAudioInfo
+      value: 
+      objectReference: {fileID: 11400000, guid: 6966ef673fa26a248a3df288572df757, type: 2}
     - target: {fileID: 2042263067340363262, guid: 01115a7fb75ddc94a85775e5367e079c, type: 3}
       propertyPath: portraitAnimator
       value: 
