@@ -1,3 +1,4 @@
-huuuuhhhhh? #portrait:cone #audio:cone
-i cant hear you, sorry
-can you speak up?
+Huuuuhhhhh? #portrait:cone #audio:cone
+I can't hear you, sorry...
+..can you speak up?
+I think it's this cone on my head...
