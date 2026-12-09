@@ -4,6 +4,7 @@ using UnityEngine;
 using TMPro;
 using Ink.Runtime;
 using UnityEngine.EventSystems;
+using UnityEngine.SceneManagement;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -19,7 +20,8 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI dialogueText;
     [SerializeField] private TextMeshProUGUI displayNameText;
     [SerializeField] private Animator portraitAnimator;
-    private Animator layoutAnimator;
+    [SerializeField] public GameObject ExistingUI;
+    [SerializeField] private Animator layoutAnimator;
 
     [Header("Choices UI")]
     [SerializeField] private GameObject[] choices;
@@ -34,7 +36,7 @@ public class DialogueManager : MonoBehaviour
     private AudioSource audioSource;
 
     private Story currentStory;
-    public bool dialogueIsPlaying { get; private set; }
+    public bool DialogueIsPlaying { get; private set; }
 
     private bool canContinueToNextLine = false;
 
@@ -50,8 +52,11 @@ public class DialogueManager : MonoBehaviour
     private DialogueVariables dialogueVariables;
     private InkExternalFunctions inkExternalFunctions;
 
+    public string sceneName;
+
     private void Awake() 
     {
+        
         if (instance != null)
         {
             Debug.LogWarning("Found more than one Dialogue Manager in the scene");
@@ -72,7 +77,7 @@ public class DialogueManager : MonoBehaviour
 
     private void Start() 
     {
-        dialogueIsPlaying = false;
+        DialogueIsPlaying = false;
         dialoguePanel.SetActive(false);
 
         // get the layout animator
@@ -116,8 +121,9 @@ public class DialogueManager : MonoBehaviour
 
     private void Update() 
     {
+
         // return right away if dialogue isn't playing
-        if (!dialogueIsPlaying) 
+        if (!DialogueIsPlaying) 
         {
             return;
         }
@@ -135,7 +141,7 @@ public class DialogueManager : MonoBehaviour
     public void EnterDialogueMode(TextAsset inkJSON, Animator emoteAnimator) 
     {
         currentStory = new Story(inkJSON.text);
-        dialogueIsPlaying = true;
+        DialogueIsPlaying = true;
         dialoguePanel.SetActive(true);
 
         dialogueVariables.StartListening(currentStory);
@@ -156,7 +162,7 @@ public class DialogueManager : MonoBehaviour
         dialogueVariables.StopListening(currentStory);
         inkExternalFunctions.Unbind(currentStory);
 
-        dialogueIsPlaying = false;
+        DialogueIsPlaying = false;
         dialoguePanel.SetActive(false);
         dialogueText.text = "";
 
@@ -164,6 +170,12 @@ public class DialogueManager : MonoBehaviour
         {
             ExistingUI.SetActive(true);
         }
+        
+        if (sceneName != null)
+        {
+            SceneManager.LoadScene(sceneName);
+        }
+
 
         // go back to default audio
         SetCurrentAudioInfo(defaultAudioInfo.id);

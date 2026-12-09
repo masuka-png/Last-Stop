@@ -15,6 +15,7 @@ namespace EasyPeasyFirstPersonController
         public float mouseSensitivity = 2f;
         public float strafeTiltAmount = 2f;
 
+
         [Header("Movement Polish")]
         public float groundAcceleration = 50f;
         public float groundDeceleration = 60f;
@@ -97,6 +98,7 @@ namespace EasyPeasyFirstPersonController
         public bool useCameraTilt = true;
         public bool useClimbTilt = true;
 
+        public bool isPaused;
         public GameObject MenuUI;
 
         // Dialogue integration
@@ -113,6 +115,8 @@ namespace EasyPeasyFirstPersonController
             Cursor.visible = false;
             MenuUI.SetActive(false);
         }
+
+ 
 
         private void Awake()
         {
@@ -134,21 +138,27 @@ namespace EasyPeasyFirstPersonController
             currentState.EnterState();
         }
 
+
+
         private void Update()
         {
 
-            if (Input.GetKeyDown(KeyCode.Escape)) 
+            if (Input.GetKeyDown(KeyCode.Escape))
             {
-                MenuUI.SetActive(true); 
-                Cursor.lockState = CursorLockMode.Locked;
-                Cursor.visible = false;
+                if (!isPaused)
+                    Pause();
+                else
+                    Resume();
             }
 
-                // Freeze the player while dialogue is playing
-                DialogueManager dm = DialogueManager.GetInstance();
-            bool inDialogue = dm != null && dm.dialogueIsPlaying;
+   
+            if (isPaused)
+                return;
 
-            // Only touch the cursor when the dialogue state changes
+
+            DialogueManager dm = DialogueManager.GetInstance();
+            bool inDialogue = dm != null && dm.DialogueIsPlaying;
+
             if (inDialogue != wasInDialogue)
             {
                 wasInDialogue = inDialogue;
@@ -157,7 +167,7 @@ namespace EasyPeasyFirstPersonController
             }
 
             if (inDialogue)
-                return; // no movement, look, or visuals during dialogue
+                return;
 
             if (currentLedgeCooldown > 0)
                 currentLedgeCooldown -= Time.deltaTime;
@@ -170,6 +180,7 @@ namespace EasyPeasyFirstPersonController
             HandleRotation();
             UpdateVisuals();
         }
+        
 
         private void HandleRotation()
         {
@@ -302,6 +313,24 @@ namespace EasyPeasyFirstPersonController
             {
                 isInWater = false;
             }
+        }
+
+        public void Pause()
+        {
+            isPaused = true;
+            MenuUI.SetActive(true);
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+            Time.timeScale = 0f; 
+        }
+
+        public void Resume()
+        {
+            isPaused = false;
+            MenuUI.SetActive(false);
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+            Time.timeScale = 1f;
         }
     }
 }

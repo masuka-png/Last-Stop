@@ -51,16 +51,20 @@ MonoBehaviour:
   dialogueText: {fileID: 0}
   displayNameText: {fileID: 0}
   portraitAnimator: {fileID: 0}
+  ExistingUI: {fileID: 0}
+  layoutAnimator: {fileID: 0}
   choices:
   - {fileID: 0}
   - {fileID: 0}
-  defaultAudioInfo: {fileID: 11400000, guid: 8a55bf03677bf6a4994bed6043fd03bb, type: 2}
+  - {fileID: 0}
+  defaultAudioInfo: {fileID: 11400000, guid: 785b693705ca55b4b8f60bdd9337b81d, type: 2}
   audioInfos:
   - {fileID: 11400000, guid: 92afdbdd41141c14c80909b5eb68e59d, type: 2}
   - {fileID: 11400000, guid: 09020c5222efe494e9b4cbd1e64e099f, type: 2}
   - {fileID: 11400000, guid: b2c7673bc54299a42b96645fdb70e535, type: 2}
   - {fileID: 11400000, guid: c058b9366666d504ca1b0ef20096bf0a, type: 2}
   - {fileID: 11400000, guid: 23dade50499e32f48b315da71f2b03eb, type: 2}
+  - {fileID: 11400000, guid: 84c7bfe98664fb74998211c23497d248, type: 2}
   makePredictable: 1
 --- !u!1 &5948532939133294693
 GameObject:
