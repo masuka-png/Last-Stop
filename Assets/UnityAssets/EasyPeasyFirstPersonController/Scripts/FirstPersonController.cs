@@ -116,6 +116,8 @@ namespace EasyPeasyFirstPersonController
             MenuUI.SetActive(false);
         }
 
+ 
+
         private void Awake()
         {
             cam = playerCamera.GetComponent<Camera>();

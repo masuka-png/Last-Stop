@@ -16,7 +16,10 @@ public class Lineup : MonoBehaviour
     {
         LineupUI.SetActive(false);
         StartLineupUI.SetActive(false);
+
     }
+
+
 
     void OnTriggerEnter(Collider other)
     {
@@ -24,6 +27,7 @@ public class Lineup : MonoBehaviour
 
         playerInRange = true;
         StartLineupUI.SetActive(true);
+
     }
 
     void OnTriggerExit(Collider other)
@@ -37,6 +41,9 @@ public class Lineup : MonoBehaviour
     void Update()
     {
         if (!playerInRange || !Input.GetKeyDown(KeyCode.E)) return;
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
 
         playerInRange = false;
         StartLineupUI.SetActive(false);

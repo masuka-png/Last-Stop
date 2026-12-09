@@ -4,6 +4,7 @@ using UnityEngine;
 using TMPro;
 using Ink.Runtime;
 using UnityEngine.EventSystems;
+using UnityEngine.SceneManagement;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -50,6 +51,8 @@ public class DialogueManager : MonoBehaviour
 
     private DialogueVariables dialogueVariables;
     private InkExternalFunctions inkExternalFunctions;
+
+    public string sceneName;
 
     private void Awake() 
     {
@@ -118,8 +121,7 @@ public class DialogueManager : MonoBehaviour
 
     private void Update() 
     {
-        Cursor.visible = false;
-        Cursor.lockState = CursorLockMode.Locked;
+
         // return right away if dialogue isn't playing
         if (!DialogueIsPlaying) 
         {
@@ -168,6 +170,12 @@ public class DialogueManager : MonoBehaviour
         {
             ExistingUI.SetActive(true);
         }
+        
+        if (sceneName != null)
+        {
+            SceneManager.LoadScene(sceneName);
+        }
+
 
         // go back to default audio
         SetCurrentAudioInfo(defaultAudioInfo.id);

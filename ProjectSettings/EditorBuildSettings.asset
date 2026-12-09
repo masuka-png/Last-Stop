@@ -28,16 +28,22 @@ EditorBuildSettings:
     guid: 933aab0741af7b2418187717da28647e
   - enabled: 1
     path: Assets/Scenes/InterrogationScenes/AshScene.unity
-    guid: c1e9ea7d4d3301644a597cc02413c8ae
+    guid: 810de21e12d14df408e78f2b5a07f3c9
   - enabled: 1
     path: Assets/Scenes/InterrogationScenes/BerryScene.unity
     guid: e7fc97cee2316494288feff9051e3a0d
   - enabled: 1
-    path: Assets/Scenes/InterrogationScenes/ConeScene.unity
-    guid: 963bdd8f1b9f2bf4a9639c9955651eee
+    path: Assets/NedScene.unity
+    guid: 4301c1628208c0b4ab7d539d3aa5de03
   - enabled: 1
+    path: Assets/Scenes/InterrogationScenes/ConeScene.unity
+    guid: a272893e501a28847919cef8639fdf3a
+  - enabled: 0
     path: Assets/Scenes/InterrogationScenes/NedScene.unity
-    guid: ff01996ae871a1741b604d379565795b
+    guid: 6fa482cd45703b94d800f1ed6ec7bb37
+  - enabled: 0
+    path: Assets/Scenes/InterrogationScenes/ConeScene 1.unity
+    guid: c5952e7086a2fdf4185809cf69e9e856
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
