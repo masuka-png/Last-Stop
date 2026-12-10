@@ -33,6 +33,8 @@ public class DialogueManager : MonoBehaviour
     private Dictionary<string, DialogueAudioInfoSO> audioInfoDictionary;
     private AudioSource audioSource;
 
+    public GameObject ExistingUI;
+
     private Story currentStory;
     public bool dialogueIsPlaying { get; private set; }
 
@@ -72,6 +74,8 @@ public class DialogueManager : MonoBehaviour
 
     private void Start() 
     {
+        ExistingUI.SetActive(false);
+
         dialogueIsPlaying = false;
         dialoguePanel.SetActive(false);
 
