@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 187eef24270cf2c43a96c6da47e7fa7d, type: 3}
-  m_Name: Default
+  m_Name: default
   m_EditorClassIdentifier: 
-  id: Default
+  id: default
   dialogueTypingSoundClips:
   - {fileID: 8300000, guid: 993f2a29a837b6e4fb0cd942ff46f106, type: 3}
   - {fileID: 8300000, guid: 7a3c74ae0f380da4b85f97288f45fea8, type: 3}

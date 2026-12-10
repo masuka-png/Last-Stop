@@ -157,7 +157,7 @@ namespace EasyPeasyFirstPersonController
 
 
             DialogueManager dm = DialogueManager.GetInstance();
-            bool inDialogue = dm != null && dm.DialogueIsPlaying;
+            bool inDialogue = dm != null && dm.dialogueIsPlaying;
 
             if (inDialogue != wasInDialogue)
             {
