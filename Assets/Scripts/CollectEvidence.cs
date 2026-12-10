@@ -20,9 +20,9 @@ public class CollectEvidence : MonoBehaviour, IInteractable
 
         Destroy(this.gameObject);
         evidence += 1;
-        if (evidence == 5)
+        if (evidence == 4)
         {
-            SceneManager.LoadScene("InterrogateSelector");
+            SceneManager.LoadScene("PrecinctLevel");
         }
         else
         {

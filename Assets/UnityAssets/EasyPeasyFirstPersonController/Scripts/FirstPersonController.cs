@@ -15,6 +15,7 @@ namespace EasyPeasyFirstPersonController
         public float mouseSensitivity = 2f;
         public float strafeTiltAmount = 2f;
 
+
         [Header("Movement Polish")]
         public float groundAcceleration = 50f;
         public float groundDeceleration = 60f;
@@ -97,8 +98,8 @@ namespace EasyPeasyFirstPersonController
         public bool useCameraTilt = true;
         public bool useClimbTilt = true;
 
-        public GameObject MenuUI;
         public bool isPaused;
+        public GameObject MenuUI;
 
         // Dialogue integration
         private bool wasInDialogue;
@@ -114,6 +115,8 @@ namespace EasyPeasyFirstPersonController
             Cursor.visible = false;
             MenuUI.SetActive(false);
         }
+
+ 
 
         private void Awake()
         {
@@ -135,6 +138,8 @@ namespace EasyPeasyFirstPersonController
             currentState.EnterState();
         }
 
+
+
         private void Update()
         {
 
@@ -146,13 +151,13 @@ namespace EasyPeasyFirstPersonController
                     Resume();
             }
 
-
+   
             if (isPaused)
                 return;
 
-  
+
             DialogueManager dm = DialogueManager.GetInstance();
-            bool inDialogue = dm != null && dm.dialogueIsPlaying;
+            bool inDialogue = dm != null && dm.DialogueIsPlaying;
 
             if (inDialogue != wasInDialogue)
             {
@@ -175,24 +180,7 @@ namespace EasyPeasyFirstPersonController
             HandleRotation();
             UpdateVisuals();
         }
-
-        public void Pause()
-        {
-            isPaused = true;
-            MenuUI.SetActive(true);
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
-            Time.timeScale = 0f; 
-        }
-
-        public void Resume()
-        {
-            isPaused = false;
-            MenuUI.SetActive(false);
-            Cursor.lockState = CursorLockMode.Locked;
-            Cursor.visible = false;
-            Time.timeScale = 1f;
-        }
+        
 
         private void HandleRotation()
         {
@@ -325,6 +313,24 @@ namespace EasyPeasyFirstPersonController
             {
                 isInWater = false;
             }
+        }
+
+        public void Pause()
+        {
+            isPaused = true;
+            MenuUI.SetActive(true);
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+            Time.timeScale = 0f; 
+        }
+
+        public void Resume()
+        {
+            isPaused = false;
+            MenuUI.SetActive(false);
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+            Time.timeScale = 1f;
         }
     }
 }
